@@ -1,0 +1,11 @@
+{
+  "name": "04-backendproject-setup",
+  "version": "1.0.0",
+  "description": "a backend at chai aur code",
+  "main": "index.js",
+  "scripts": {
+    "test": "js, backend, chai"
+  },
+  "author": "Ahmad Faras",
+  "license": "ISC"
+}
